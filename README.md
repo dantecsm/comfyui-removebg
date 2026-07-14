@@ -23,7 +23,7 @@ git clone https://github.com/your/comfyui-removebg.git
 
 ## 工作流
 
-导入 `RemoveBG抠图.json` 即可获得完整工作流：
+导入 `workfow/workflow.json` 即可获得完整工作流：
 
 ```
                         ┌→ PreviewImage (color 参考图)
